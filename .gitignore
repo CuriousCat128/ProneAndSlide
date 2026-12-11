@@ -1,0 +1,34 @@
+# eclipse
+bin
+*.launch
+.settings
+.metadata
+.classpath
+.project
+
+# idea
+out
+*.ipr
+*.iws
+*.iml
+.idea
+
+# gradle
+build
+.gradle
+
+# other
+eclipse
+run
+
+# dev workspace kept outside the repo (see ProneAndSlide-internal)
+deps_ref
+tools
+logs
+config
+.trae
+run1
+run2
+
+# Files from Forge MDK
+forge*changelog.txt

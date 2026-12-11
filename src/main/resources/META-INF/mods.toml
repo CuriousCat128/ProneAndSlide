@@ -1,0 +1,41 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="MIT"
+issueTrackerURL=""
+
+[[mods]]
+modId="proneandslide"
+version="1.0.2"
+displayName="Prone and Slide"
+authors="ProneAndSlide"
+description='''
+Adds sliding, crawling, diving and omni-directional sprinting movement to Minecraft.
+'''
+
+[[dependencies.proneandslide]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.proneandslide]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.proneandslide]]
+    modId="playeranimator"
+    mandatory=true
+    versionRange="[1.0,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.proneandslide]]
+    modId="cloth_config"
+    mandatory=false
+    versionRange="[11.0.0,)"
+    ordering="NONE"
+    side="BOTH"
